@@ -1,0 +1,9 @@
+wire_diameter_mm,closest_awg,branch_diameter_alu_one_third_mm,branch_diameter_copper_one_quarter_mm,length_500g_alu_m,length_500g_copper_m,typical_use,source_url
+1.0,18 AWG (1.02 mm),2.5-3.5,3.5-4.5,~235,~71,"Fine twigs, maple ramification, shohin tips",https://bonsaiwirespec.com/aluminum/
+1.5,15-14 AWG (1.45-1.63 mm),4.0-5.0,5.5-6.5,~105,~32,"Secondary branches, juniper pads, small deciduous",https://bonsaiwirespec.com/aluminum/
+2.0,12 AWG (2.05 mm),5.5-6.5,7.5-8.5,~59,~18,"Primary shoots, medium pine & deciduous limbs",https://bonsaiwirespec.com/aluminum/
+2.5,10 AWG (2.59 mm),7.0-8.5,9.5-11.0,~38,~11.4,"Structural primary branches, stiff conifer limbs",https://bonsaiwirespec.com/aluminum/
+3.0,9-8 AWG (2.91-3.26 mm),8.5-10.0,11.5-13.0,~26,~7.9,"Thick primary branches, young trunks",https://bonsaiwirespec.com/aluminum/
+3.5,8-7 AWG (3.26-3.66 mm),10.0-11.5,13.5-15.0,~19,~5.8,"Heavy structural limbs, conifer trunk bends",https://bonsaiwirespec.com/aluminum/
+4.0,6 AWG (4.12 mm),11.5-13.5,15.5-17.5,~14.7,~4.4,"Heavy trunk bends, stiff pines & junipers",https://bonsaiwirespec.com/aluminum/
+5.0,4 AWG (5.19 mm),14.5-17.0,19.0-22.0,~9.4,~2.8,"Massive trunks (use raffia or guy wires above 16 mm)",https://bonsaiwirespec.com/aluminum/

@@ -1,0 +1,10 @@
+machine_family,model_codes,nominal_basket_mm,ear_count,group_interface,tamper_puck_notes,verification_status,source_url
+Barista Express,"BES870XL, BES870, SES875, BES878",54,3-ear,Breville/Sage 54mm three-ear,"~53.3mm tampers and ~53.5mm puck screens",Documented,https://portafiltersize.com/machines/
+Dual Boiler & Oracle,"BES920XL, BES920, SES920, BES900, BES980XL, SES980, BES990, SES990",58,Proprietary,Breville proprietary 58mm (not E61),"58mm Breville basket class; never 54mm and never E61",Documented,https://portafiltersize.com/machines/
+Infuser & Bambino,"BES840XL, BES840, BES450, BES500, SES450, SES500, BES810",54,3-ear,Breville 54mm three-ear basket family,"~53.3mm tools",Documented,https://portafiltersize.com/machines/
+De'Longhi Dedica,"EC680, EC685, EC785, EC885",51,3-ear,De'Longhi 51mm three-ear (EC890 excluded),"51mm three-ear collar",Documented,https://portafiltersize.com/machines/
+De'Longhi Stilosa & ECP,"EC260, EC260BK, ECP3420, ECP3630, ECP3220",51,2-ear,De'Longhi 51mm two-ear lock,"Two-ear lock rather than Dedica three-ear collar",Documented,https://portafiltersize.com/machines/
+Gaggia Classic / Pro / Evo,"RI9380, RI9480, Classic Pro, Classic Evo Pro",58,2-ear (angled),Gaggia angled two-ear lug orientation (not E61),"Accepts 58mm baskets and basket tools",Documented,https://portafiltersize.com/machines/
+Lelit Anna (LELIT57),"PL41EM, PL41TEM, PL41LEM, PL41QE",57,LELIT57,Lelit 57mm LELIT57 group and basket class,"58mm Lelit accessories will not fit",Stated,https://portafiltersize.com/machines/
+Profitec GO,"Profitec GO, GO 2.0",58,Ring brew group (ear thickness unverified),Ring brew group (not E61),"Unverified ear thickness and collar clearances remain blank",Partial Blank / Unverified,https://portafiltersize.com/machines/
+Rancilio Silvia,"Silvia V1-V6, Silvia M",58,Rancilio lug geometry,Rancilio 58mm (not E61),"Accepts 58mm basket class",Documented,https://portafiltersize.com/machines/
